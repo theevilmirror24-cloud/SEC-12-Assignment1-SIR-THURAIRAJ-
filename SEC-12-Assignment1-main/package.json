@@ -1,0 +1,12 @@
+{
+  "name": "sec-12-assignment1-main",
+  "version": "1.0.0",
+  "description": "1. Make sure you have Node.js installed 2. Run commands like:",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
